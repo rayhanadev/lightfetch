@@ -23,6 +23,7 @@ const getRequest = (url, headers) => {
 				const returnable = {
 					response,
 					status: response.statusCode,
+					headers: response.headers,
 					toJSON: () => {
 						try {
 							return JSON.parse(responseData);
